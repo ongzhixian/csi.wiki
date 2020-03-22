@@ -18,6 +18,6 @@
     Box body
   </div>
   <div class="Box-footer">
-    Box footer
+    [[Projects]]  
   </div>
 </div>
