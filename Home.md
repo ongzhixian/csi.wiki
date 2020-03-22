@@ -1,22 +1,16 @@
-Welcome to the csi wiki!
+# Welcome to the CSI Wiki!
 
-CSI is essentially a ticket tracker web application.
-The name CSI are derived from the three main ticket types:
+About CSI project
+-----------------
 
-1. Change request
-2. Service request
-3. Incident
+The CSI project is my exploratory project.
 
-<button>custom button</button>
+But the end goal remains developing applications based on findings from exploration.
 
-<script>
-window.alert("hello");
-<script>
+About this wiki
+---------------
 
+This is an effort to use Github's wiki as a means of documenting the project.
 
-<span class="testbold">helo</span>
+The reasons to use Github's wiki is because it comes free with the project and since we are already using Github as source code repository, we might as well try to make full use of all its other features as well.
 
-<link rel="stylesheet" type="text/css" href="site.css" />
-
-
-https://github.github.com/gfm/#raw-html
