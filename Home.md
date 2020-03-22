@@ -12,3 +12,8 @@ The name CSI are derived from the three main ticket types:
 <script>
 window.alert("hello");
 <script>
+
+
+<span class="testbold">helo</span>
+
+<link rel="stylesheet" type="text/css" href="site.css" />
