@@ -29,7 +29,6 @@ The goal of authentication seeks to answer the following question:
 
 *Are user-provided credentials same as the credentials stored in system?*
 
-
 1.4 Components
 --------------
 
@@ -40,4 +39,3 @@ We already identified that we have 2 forms of authentication credentials format.
 1 consisting of a username-password pair, the other simply a token.
 
 We want to standardized a structure that can represent these formats that is extensible for other formats that may come.
-
