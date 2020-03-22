@@ -3,6 +3,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Project 1](./projects/Project1)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Project 2](./projects/Project2)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Project 3](./projects/Project3)  
+[[Development]]  
+
+[[Quality Assurance]]  
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;[Installation](.)  
