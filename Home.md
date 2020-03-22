@@ -6,3 +6,9 @@ The name CSI are derived from the three main ticket types:
 1. Change request
 2. Service request
 3. Incident
+
+<button>custom button</button>
+
+<script>
+window.alert("hello");
+<script>
